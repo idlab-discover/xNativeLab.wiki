@@ -4,4 +4,4 @@
   * [Create new cluster](https://github.com/IBCNServices/TenguLabs/wiki/Create-new-cluster)
   * [Delete cluster](https://github.com/IBCNServices/TenguLabs/wiki/Delete-cluster)
 * Getting started with TenguLabs
-  * [login](https://github.com/IBCNServices/TenguLabs/wiki/Login)
+  * [Login](https://github.com/IBCNServices/TenguLabs/wiki/Login)
