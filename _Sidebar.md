@@ -5,3 +5,4 @@
   * [Delete cluster](https://github.com/IBCNServices/TenguLabs/wiki/Delete-cluster)
 * Getting started with TenguLabs
   * [Login](https://github.com/IBCNServices/TenguLabs/wiki/Login)
+  * [Get network access to the cluster using the VPN](https://github.com/IBCNServices/TenguLabs/wiki/Get-network-access-to-the-cluster-with-VPN)
