@@ -5,7 +5,7 @@ Your Kubernetes cluster is not accessible to the internet. If you want to deploy
 You can [download the VPN config file from the Tengulabs user interface](https://tengulabs.ilabt.imec.be/Network). After downloading the config file, follow these tutorials to connect your computer to the VPN.
 
 * [Connect an Ubuntu Desktop.](#ubuntu-desktop-client)
-* [Connect a Ubuntu Server.](#ubuntu-server-client)
+* [Connect an Ubuntu Server.](#ubuntu-server-client)
 * [Connect a MacOSX Desktop.](https://openvpn.net/index.php/access-server/docs/admin-guides-sp-859543150/howto-connect-client-configuration/183-how-to-connect-to-access-server-from-a-mac.html)
 * [Connect a Windows Desktop.](#windows-desktop-client)
 
