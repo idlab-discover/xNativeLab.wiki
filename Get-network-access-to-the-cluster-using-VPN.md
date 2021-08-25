@@ -23,19 +23,19 @@ After adding this, reboot your computer. After rebooting, you can add the VPN us
 1. Open the "Settings" app.
 2. Go to the "Network" tab and click on the `+` symbol next to "VPN".
 
-   <img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-setting-new-vpn.png" width="600" />
+   > <img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-setting-new-vpn.png" width="600" />
 3. Choose **"Import from file..."**
 
-    <img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-settings-import-from-file.png" width="500" />
+   > <img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-settings-import-from-file.png" width="500" />
 
 4. Choose the config file you just downloaded.
 5. Click "Add" to add the VPN.
 
-   <img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-settings-add.png" width="500" />
+   > <img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-settings-add.png" width="500" />
 
 After adding the VPN, you can start it either from this Settings panel or by clicking on the applet in the top-right corner of your screen and enabling the VPN from the slide-down menu.
 
-<img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-enable.png" />
+> <img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-enable.png" />
 
 <a name="ubuntu-server-client"></a>
 ## Connect an Ubuntu Server
