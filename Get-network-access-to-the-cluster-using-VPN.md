@@ -29,6 +29,10 @@ After adding this, reboot your computer. After rebooting, you can add the VPN us
    > <img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-settings-import-from-file.png" width="500" />
 
 4. Choose the config file you just downloaded.
+5. Go to the IPv4 tab and enable the check box `Use this connection only for resources on its network`.
+
+   > <img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-settings-no-gw.png" width="500" />
+
 5. Click "Add" to add the VPN.
 
    > <img src="https://raw.githubusercontent.com/IBCNServices/TenguLabs/main/images/vpn-ubuntu-settings-add.png" width="500" />
