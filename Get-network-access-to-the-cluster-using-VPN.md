@@ -1,4 +1,4 @@
-Your Kubernetes cluster is not accessible from the internet. If you want to deploy and manage applications in your cluster, you need to use the VPN. Each Fed4FIRE user gets an individual VPN configuration. Do not share this config with other users.
+Your Kubernetes cluster is not accessible to the internet. If you want to deploy and manage applications in your cluster, you need to use the VPN. Each Fed4FIRE user gets an individual VPN configuration. Do not share this config with other users.
 
 > Note: each cluster has an _internal_ and _external_ network. The VPN gives you access to the _external_ network of the cluster. Pods running inside of Kubernetes are only accessible from the _internal_ network by default. To learn how to make services accessible to the external network, see TODO.
 
