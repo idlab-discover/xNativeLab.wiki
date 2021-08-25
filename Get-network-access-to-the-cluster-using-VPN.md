@@ -2,7 +2,7 @@ Your Kubernetes cluster is not accessible to the internet. If you want to deploy
 
 > Note: each cluster has an _internal_ and _external_ network. The VPN gives you access to the _external_ network of the cluster. Pods running inside of Kubernetes are only accessible from the _internal_ network by default. To learn how to make services accessible to the external network, see TODO.
 
-You can download the VPN config file from the Tengulabs user interface. After downloading the config file, follow these tutorials to connect your computer to the VPN.
+You can [download the VPN config file from the Tengulabs user interface](https://tengulabs.ilabt.imec.be/Network). After downloading the config file, follow these tutorials to connect your computer to the VPN.
 
 * [Connect an Ubuntu Desktop.](#ubuntu-desktop-client)
 * [Connect a Ubuntu Server.](#ubuntu-server-client)
