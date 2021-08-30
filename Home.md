@@ -7,3 +7,4 @@ Getting started with your own personal Kubernetes cluster is a simple process.
 1. Create a Kubernetes cluster. For more information, see [Create new cluster](https://github.com/IBCNServices/TenguLabs/wiki/Create-new-cluster)
 1. Configure and turn on the VPN on your computer. For more information, see [Retrieve and install VPN config](https://github.com/IBCNServices/TenguLabs/wiki/Retrieve-and-install-VPN-config).
 1. Install and configure `kubectl` on your computer. For more information, see [Retrieve and install `kubectl` config](https://github.com/IBCNServices/TenguLabs/wiki/Retrieve-and-install-kubectl-config).
+1. [Install applications on your cluster with Kubeapps.](https://github.com/IBCNServices/TenguLabs/wiki/Install-apps-with-KubeApps)
