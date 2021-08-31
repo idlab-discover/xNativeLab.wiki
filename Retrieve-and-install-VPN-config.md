@@ -6,7 +6,7 @@ You can [download the VPN config file from the Tengulabs user interface](https:/
 
 * [Connect an Ubuntu Desktop.](#ubuntu-desktop-client)
 * [Connect an Ubuntu Server.](#ubuntu-server-client)
-* [Connect a MacOSX Desktop.](https://openvpn.net/index.php/access-server/docs/admin-guides-sp-859543150/howto-connect-client-configuration/183-how-to-connect-to-access-server-from-a-mac.html)
+* [Connect a MacOSX Desktop.](#macos-desktop-client)
 * [Connect a Windows Desktop.](#windows-desktop-client)
 
 <a name="ubuntu-desktop-client"></a>
@@ -52,3 +52,21 @@ sudo openvpn --config <client-name>.ovpn
 # Use the following command if you want to use the DNS settings that the OpenVPN server pushes
 sudo openvpn --config <client-name>.ovpn --script-security 2 --up /etc/openvpn/update-resolv-conf --down /etc/openvpn/update-resolv-conf
 ```
+
+<a name="windows-desktop-client"></a>
+## Connect a Windows Desktop
+
+1. Install OpenVPN Connect Client for Windows: https://openvpn.net/client-connect-vpn-for-windows/
+1. Start the program.
+1. Choose to import a profile from a file.
+1. Choose the file you just downloaded.
+1. Start the VPN
+
+<a name="macos-desktop-client"></a>
+## Connect a macOS Desktop
+
+1. Install OpenVPN Connect Client for macOS: https://openvpn.net/client-connect-vpn-for-mac-os/
+1. Start the program.
+1. Choose to import a profile from a file.
+1. Choose the file you just downloaded.
+1. Start the VPN
