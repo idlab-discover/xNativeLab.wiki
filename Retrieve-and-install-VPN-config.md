@@ -6,7 +6,7 @@ You can [download the VPN config file from the Tengulabs user interface](https:/
 
 * [Connect an Ubuntu Desktop.](#ubuntu-desktop-client)
 * [Connect an Ubuntu Server.](#ubuntu-server-client)
-* [Connect a MacOSX Desktop.](#macos-desktop-client)
+* [Connect a macOS Desktop.](#macos-desktop-client)
 * [Connect a Windows Desktop.](#windows-desktop-client)
 
 <a name="ubuntu-desktop-client"></a>
