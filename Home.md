@@ -1,4 +1,9 @@
-The [IDLab Tengu platform](https://tengulabs.ilabt.imec.be/) (Ghent University – imec) is a platform for experimentation with complex technologies. While its initial focus was mainly on big data experimentation, it now supports a wide variety of frameworks, backed by a fully managed Kubernetes cluster. With Tengu, it is a breeze to start experimenting and to take your first steps into this new world. The library of managed components is continuously expanded.
+[Tengu Labs](https://tengulabs.ilabt.imec.be/) is a testbed for experimenting with Kubernetes and cloud native technologies. With only a few clicks, you can spin up your own Kubernetes cluster in the [IDLab](https://idlab.technology/) data center.
+
+* :heavy_check_mark: Fully managed Kubernetes clusters for experimenting
+* :heavy_check_mark: Customizable number of nodes and machine size
+* :heavy_check_mark: Full admin access
+* :heavy_check_mark: Personal VPN
 
 ## Getting started
 
