@@ -1,3 +1,3 @@
-Having trouble with Tengu Labs? Send an email to [fed4fire-experimenters@googlegroups.com](mailto:fed4fire-experimenters@googlegroups.com) with "Tengu Labs" in the title to get support. For more information about this mailinglist, read [Fed4FIRE+ Experimenters Forum](https://doc.fed4fire.eu/support.html#forum).
+Having trouble with Tengu Labs? [Join our slack](https://join.slack.com/t/tengu-labs/shared_invite/zt-1oatt9lio-NmiAzjjG_J~bj8tMKxm1Yg) and explain your issue in the `#support` channel.
 
 Are you missing a critical feature? [Create an issue in this repository](https://github.com/IBCNServices/TenguLabs/issues) to request new features.
