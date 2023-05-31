@@ -1,9 +1,9 @@
-* [Home](https://github.com/IBCNServices/TenguLabs/wiki)
+* [Home](https://github.com/idlab-discover/CloudNativeLab/wiki)
 * How to
-  * [Create new cluster](https://github.com/IBCNServices/TenguLabs/wiki/Create-new-cluster)
-  * [Retrieve and install VPN config](https://github.com/IBCNServices/TenguLabs/wiki/Retrieve-and-install-VPN-config)
-  * [Retrieve and install kubectl config](https://github.com/IBCNServices/TenguLabs/wiki/Retrieve-and-install-kubectl-config)
-  * [Delete cluster](https://github.com/IBCNServices/TenguLabs/wiki/Delete-cluster)
-* Getting started with TenguLabs
-  * [Login](https://github.com/IBCNServices/TenguLabs/wiki/Login)
+  * [Create new cluster](https://github.com/idlab-discover/CloudNativeLab/wiki/Create-new-cluster)
+  * [Retrieve and install VPN config](https://github.com/idlab-discover/CloudNativeLab/wiki/Retrieve-and-install-VPN-config)
+  * [Retrieve and install kubectl config](https://github.com/idlab-discover/CloudNativeLab/wiki/Retrieve-and-install-kubectl-config)
+  * [Delete cluster](https://github.com/idlab-discover/CloudNativeLab/wiki/Delete-cluster)
+* Getting started with CloudNativeLab
+  * [Login](https://github.com/idlab-discover/CloudNativeLab/wiki/Login)
 
