@@ -4,6 +4,7 @@
   * [Retrieve and install VPN config](https://github.com/idlab-discover/CloudNativeLab/wiki/Retrieve-and-install-VPN-config)
   * [Retrieve and install kubectl config](https://github.com/idlab-discover/CloudNativeLab/wiki/Retrieve-and-install-kubectl-config)
   * [Delete cluster](https://github.com/idlab-discover/CloudNativeLab/wiki/Delete-cluster)
+  * [Access a node](https://github.com/idlab-discover/CloudNativeLab/wiki/Access-a-node)
 * Getting started with CloudNativeLab
   * [Login](https://github.com/idlab-discover/CloudNativeLab/wiki/Login)
 
