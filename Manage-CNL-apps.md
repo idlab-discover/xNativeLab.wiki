@@ -33,10 +33,12 @@ You can find your installed apps by navigating to `Manage clusters`, selecting t
 
 If you already have a cluster you can install an app by navigating to `Manage clusters`, selecting the cluster and opening the `applications` tab. There will be a `+` button which will direct you to the application installation page and will prepare the app settings for that specific cluster.
 
-## Deleting an app
-
-You can delete an app by navigating to `Manage clusters`, selecting the cluster and opening the `applications` tab. Select the app you want to delete and click the `open` button. This will direct you to the app status page which has a delete button.
-
 ## Installing multiple apps
 
 You can install multiple apps on a cluster. However some apps might not work nicely together. For example the `cnl-quickstart` chart installs a Kafka cluster inside the `kafka` namespace and the `kafka-quickstart` app will want to do the same.
+
+# Deleting an app
+
+You can delete an app by navigating to `Manage clusters`, selecting the cluster and opening the `applications` tab. Select the app you want to delete and click the `open` button. This will direct you to the app status page which has a delete button.
+
+
