@@ -6,6 +6,6 @@
   * [Delete cluster](https://github.com/idlab-discover/xNativeLab/wiki/Delete-cluster)
   * [Access a node](https://github.com/idlab-discover/xNativeLab/wiki/Access-a-node)
   * [Manage xNativeApps](https://github.com/idlab-discover/xNativeLab/wiki/Manage-CNL-apps)
-* Getting started with CloudNativeLab
+* Getting started with xNativeLab
   * [Login](https://github.com/idlab-discover/xNativeLab/wiki/Login)
 
